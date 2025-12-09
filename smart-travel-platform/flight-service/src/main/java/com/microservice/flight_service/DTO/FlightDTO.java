@@ -1,0 +1,18 @@
+package com.microservice.flight_service.DTO;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+
+public class FlightDTO {
+    private Long id;
+    private String flightNumber;
+    private String origin;
+    private String destination;
+    private Double price;
+    private Boolean available;
+}
